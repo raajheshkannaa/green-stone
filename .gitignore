@@ -1,0 +1,36 @@
+*.swp
+package-lock.json
+.pytest_cache
+*.egg-info
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# CDK Context & Staging files
+.cdk.staging/
+cdk.out/
+
+# If you add real secrets to config.py, uncomment these:
+# config.py
+# src/revertsg-1/config.py
+# src/revertsg-2/config.py
+# stacks/config.py
+
+# OS
+.DS_Store
+
+# Old media files
+*.mp4
+*.gif
+*.pdf
